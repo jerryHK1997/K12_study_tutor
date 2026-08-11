@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="80mm" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="760" fill="none" stroke="#006B3F" stroke-opacity="0.32" stroke-width="3"/>
+  <text x="400" y="445" text-anchor="middle" dominant-baseline="middle"
+        font-family="Caveat-Bold, Caveat, cursive" font-size="150" fill="#006B3F"
+        letter-spacing="-6">EdN 2026</text>
+</svg>

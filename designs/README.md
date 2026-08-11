@@ -1,31 +1,31 @@
-# 麥克風標設計 · 第三屆教育神經科學大會 / EdN 2026
+# 麥克風標設計（六版本）
 
-以香港教育大學標誌綠（`#006B3F`）為字色、白底的話筒台標（mic flag）正面設計。文字單行、繁體中文（英文除外），手寫藝術字風格。
+白底、教大綠字（`#006B3F`）、單行、手寫藝術字。繁體中文與英文各三版。
 
-## 款式一 · 中文全稱
+本輪重點：**字面占比提高、字距收緊**（英文尤甚）。
 
-| 檔案 | 說明 |
-|------|------|
-| `mic-flag-style1-第三屆教育神經科學大會.png` | 300dpi 高清列印稿（2400×2400） |
-| `mic-flag-style1-第三屆教育神經科學大會.svg` | 矢量稿（80×80mm） |
+## 繁體中文 ·「第三屆教育神經科學大會」
 
-文字（單行繁體）：**第三屆教育神經科學大會**  
-字體：芫荽 Iansui（繁體手寫風格）+ 逐字微旋轉／錯落
+| 版本 | PNG | SVG |
+|------|-----|-----|
+| 繁中 · 版本一（穩健緊湊） | `mic-flag-zh-v1-第三屆教育神經科學大會.png` | `mic-flag-zh-v1-第三屆教育神經科學大會.svg` |
+| 繁中 · 版本二（靈動+墨線） | `mic-flag-zh-v2-第三屆教育神經科學大會.png` | `mic-flag-zh-v2-第三屆教育神經科學大會.svg` |
+| 繁中 · 版本三（極致占幅） | `mic-flag-zh-v3-第三屆教育神經科學大會.png` | `mic-flag-zh-v3-第三屆教育神經科學大會.svg` |
 
-## 款式二 · 英文簡稱
+## English ·「EdN 2026」
 
-| 檔案 | 說明 |
-|------|------|
-| `mic-flag-style2-EdN-2026.png` | 300dpi 高清列印稿（2400×2400） |
-| `mic-flag-style2-EdN-2026.svg` | 矢量稿（80×80mm） |
+| 版本 | PNG | SVG |
+|------|-----|-----|
+| 英文 · 版本一（Caveat 緊湊） | `mic-flag-en-v1-EdN-2026.png` | `mic-flag-en-v1-EdN-2026.svg` |
+| 英文 · 版本二（Patrick Hand） | `mic-flag-en-v2-EdN-2026.png` | `mic-flag-en-v2-EdN-2026.svg` |
+| 英文 · 版本三（Kalam 飽滿） | `mic-flag-en-v3-EdN-2026.png` | `mic-flag-en-v3-EdN-2026.svg` |
 
-文字（單行）：**EdN 2026**  
-字體：Caveat（手寫體）+ 逐字微旋轉／錯落
+## 總覽
+
+見 `mic-flag-six-variants-sheet.png`
 
 ## 再生
 
 ```bash
 python3 designs/generate_mic_flags.py
 ```
-
-字體檔位於 `designs/fonts/`（OFL 授權）。頂部五葉裝飾為原創幾何圖形，呼應教大校徽「五葉」意象，並非校徽複製件。
