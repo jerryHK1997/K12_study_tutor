@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="80mm" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#ffffff"/>
+  <rect x="36" y="36" width="728" height="728" fill="none" stroke="#006B3F" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="48" y="48" width="704" height="704" fill="none" stroke="#006B3F" stroke-opacity="0.16" stroke-width="1"/>
+  <g transform="translate(400,130)" fill="#006B3F" fill-opacity="0.22">
+    <ellipse cx="0" cy="-24" rx="9" ry="22"/>
+    <ellipse cx="0" cy="-24" rx="9" ry="22" transform="rotate(-28)"/>
+    <ellipse cx="0" cy="-24" rx="9" ry="22" transform="rotate(28)"/>
+    <ellipse cx="0" cy="-24" rx="9" ry="22" transform="rotate(-52)"/>
+    <ellipse cx="0" cy="-24" rx="9" ry="22" transform="rotate(52)"/>
+    <circle cx="0" cy="6" r="6" fill-opacity="0.35"/>
+  </g>
+  <text x="400" y="430" text-anchor="middle"
+        font-family="Iansui, LXGW WenKai, KaiTi, STKaiti, serif"
+        font-size="64" fill="#006B3F">第三屆教育神經科學大會</text>
+</svg>
